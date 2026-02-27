@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a = 5;          // declaration + assignment statement
+    int b = 3;          // declaration + assignment statement
+    int sum = a + b;    // arithmetic statement
+    cout << sum;        // output statement
+    return 0;           // return statement
+}
